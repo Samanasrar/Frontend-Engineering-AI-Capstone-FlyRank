@@ -1,3 +1,13 @@
+#settings {
+  padding: 2rem 1.25rem 0;
+}
+
+@media (max-width: 1024px) {
+  #settings {
+    padding: 1.5rem 1rem 0;
+  }
+}
+
 .counter {
   font-size: 16px;
   padding: 5px 10px;

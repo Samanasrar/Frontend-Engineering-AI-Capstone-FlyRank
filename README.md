@@ -56,3 +56,42 @@ Project standards (coding style, folder layout, React and a11y guidelines, Git w
 ## License
 
 [MIT License](LICENSE) — Copyright (c) Saman Asrar
+## Planned Capstone Project
+
+This repository will evolve into a production-ready AI-powered SEO Dashboard built with React, Vite, and Tailwind CSS. The application will demonstrate modern frontend engineering practices including reusable components, responsive design, routing, state management, accessibility, and AI-assisted development workflows.
+
+The project will be developed incrementally throughout the FlyRank Frontend AI Engineering Internship.
+
+## Project Roadmap
+
+### Phase 1
+- Repository setup
+- Development environment
+- Documentation
+
+### Phase 2
+- React + Vite initialization
+- Tailwind CSS setup
+- Routing
+
+### Phase 3
+- Authentication UI
+- Dashboard layout
+- Responsive navigation
+
+### Phase 4
+- AI SEO modules
+- Analytics
+- Data visualization
+
+### Phase 5
+- Performance optimization
+- Accessibility improvements
+- Deployment
+## Development Workflow
+
+- AI-assisted development using Cursor
+- Version control with Git and GitHub
+- Conventional Commits for commit history
+- Incremental feature development
+- Code reviews and documentation updates

@@ -1,46 +1,58 @@
 # FlyRank Frontend AI Engineering Capstone
 
-Capstone repository for the **FlyRank Frontend AI Engineering Internship**: modern frontend work, responsible AI-assisted development, and engineering practices suitable for review and portfolio use.
+> Capstone project for the FlyRank Frontend AI Engineering Internship—portfolio-ready frontend engineering with thoughtful use of AI tooling.
 
-## Overview
+## About
 
-This project will grow into a **React + Vite** application built with **HTML5**, **CSS3**, and **JavaScript (ES6+)**. The focus is readable structure, accessibility, clean code, and documentation—not only shipping features, but explaining and defending design choices in demos and code review.
+This repository hosts the internship capstone: a **React + Vite** app using **HTML5**, **CSS3**, and **JavaScript (ES6+)**. Work here emphasizes structure, accessibility, clean code, and clear documentation so features hold up in review, demos, and interviews.
 
-**Status:** Initial repository setup. Application scaffolding and setup commands will be added as development begins.
+**Current status:** Early setup. The Vite + React application scaffold and run scripts are not in the repo yet; conventions and docs are in place first.
+
+## Goals
+
+- Build a modern, maintainable React UI with Vite
+- Apply accessibility and responsive layout practices (WCAG-oriented)
+- Use AI assistants responsibly: small diffs, human review, no secrets in chat or commits
+- Document decisions and follow [Conventional Commits](https://www.conventionalcommits.org/) on GitHub
 
 ## Tech stack
 
-| Area | Tools |
-|------|--------|
+| Layer | Technology |
+|-------|------------|
 | UI | React (functional components, hooks) |
-| Build | Vite |
-| Runtime | Node.js (LTS) |
-| Styling & markup | HTML5, CSS3 |
-| Source control | Git, GitHub |
+| Tooling | Vite, Node.js (LTS) |
+| Languages | HTML5, CSS3, JavaScript (ES6+) |
+| Workflow | Git, GitHub |
 
-## Repository layout
+## Documentation
 
-| Path | Purpose |
-|------|---------|
-| `.cursor/rules/project-rules.md` | Coding standards, Git conventions, a11y, and AI usage guidelines |
+Project standards (coding style, folder layout, React and a11y guidelines, Git workflow, AI usage) live in **[`.cursor/rules/project-rules.md`](.cursor/rules/project-rules.md)**. Read that before opening substantial PRs or using Cursor on this repo.
+
+## Project structure
+
+| Path | Description |
+|------|-------------|
+| `.cursor/rules/project-rules.md` | Engineering and collaboration standards |
 | `LICENSE` | MIT License |
-
-Planned application source will live under `src/` following the structure described in the project rules.
+| `src/` *(planned)* | Application source (see project rules for layout) |
 
 ## Getting started
 
-1. **Clone** the repository.
-2. **Read** [`.cursor/rules/project-rules.md`](.cursor/rules/project-rules.md) for conventions and workflow (including [Conventional Commits](https://www.conventionalcommits.org/)).
-3. **Install & run** — after the Vite + React scaffold is committed, this section will list prerequisites (Node version), install, dev, build, and preview commands.
+**Prerequisites (once the app is scaffolded):** Node.js LTS and npm (or another package manager documented in the repo).
 
-Do not commit secrets; use `.env` locally and `.env.example` in the repo when environment variables are introduced.
+1. Clone the repository.
+2. Review [project rules](.cursor/rules/project-rules.md).
+3. Install dependencies and start the dev server—commands will be added here when `package.json` and Vite are committed (typical flow: `npm install`, `npm run dev`, `npm run build`).
+
+**Environment variables:** Keep secrets in local `.env` files only. When the app needs configuration, commit a `.env.example` with placeholder names and no real values.
 
 ## Contributing
 
-- Use feature branches and pull requests against `main`.
-- Keep commits small and messages in Conventional Commits format.
-- Match existing patterns in the codebase and project rules.
+- Branch from `main` using names such as `feature/…`, `fix/…`, or `docs/…`.
+- Open pull requests with a short summary and a test plan for UI changes.
+- Write commit messages in Conventional Commits format (`feat:`, `fix:`, `docs:`, etc.).
+- Align with [project rules](.cursor/rules/project-rules.md) and existing code patterns.
 
 ## License
 
-This project is licensed under the [MIT License](LICENSE).
+[MIT License](LICENSE) — Copyright (c) Saman Asrar

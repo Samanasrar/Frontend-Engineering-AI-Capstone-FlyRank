@@ -224,3 +224,23 @@ When implementing or modifying code in this repository:
 4. Propose **Conventional Commits** messages for user-requested commits.
 5. Minimize diff scope; no unrelated refactors; no secrets in repo or chat.
 6. Update **README** when setup, scripts, or env vars change.
+# Additional Rules Learned from FE-03
+
+## 1. Keep form logic separate from UI
+Business logic and state management should be implemented inside reusable custom hooks instead of React components.
+
+## 2. Store validation in utility functions
+Validation logic must live in dedicated utility files (for example, `src/utils/validateSettings.js`) rather than being embedded inside UI components.
+
+## 3. Build accessible forms by default
+Every form field must include:
+- A connected `<label>`
+- Keyboard accessibility
+- Appropriate ARIA attributes (`aria-invalid`, `aria-describedby`, `role="alert"`, etc.)
+- Clear validation messages
+
+## 4. Prefer controlled components
+All form inputs should be controlled using React state.
+
+## 5. Keep components focused
+Each component should have a single responsibility and avoid mixing presentation, validation, and business logic.
